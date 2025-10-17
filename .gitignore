@@ -1,0 +1,43 @@
+# ========================
+# Maven
+# ========================
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# ========================
+# IDE: Eclipse / Spring Tools (STS)
+# ========================
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.sts4-cache/
+.apt_generated/
+
+# ========================
+# Database H2 (in memoria o file temporanei)
+# ========================
+*.h2.db
+*.mv.db
+*.trace.db
+
+# ========================
+# Logs e file temporanei
+# ========================
+logs/
+*.log
+*.tmp
+*~
+
+# ========================
+# Sistema operativo
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Non escludere cartelle "data" generiche (a meno che non le usi)
+# Se hai una cartella "data" nel progetto e NON vuoi committarla, decommenta:
+/data/
